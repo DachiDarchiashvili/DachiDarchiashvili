@@ -7,6 +7,9 @@
 [![Python, Django, Flask, AWS, GCP](https://skillicons.dev/icons?i=python,django,flask,aws,gcp)](https://skillicons.dev)
 </div>
 
+## Github Pages
+[Small projects](https://dachidarchiashvili.github.io)
+
 ## 🎮 When I'm AFK:
 
 [![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/id/dachidarchiashvili/)
